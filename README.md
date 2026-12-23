@@ -468,19 +468,16 @@ Kathmandu, Nepal
 ------------------------------------------------------------------------
 
 ## License
+## Copyright and usage
 
-This project is a custom website concept for NOIRÉ.
+Copyright © 2026 Sanskar Karki. All rights reserved in the original materials
+identified in this repository.
 
-Restaurant photography, logos, fonts, and other third-party assets
-should only be used when you have the appropriate rights or licenses.
+Third-party dependencies and assets are not owned by the repository author
+and remain subject to their respective licenses. This repository is public;
+GitHub's Terms of Service permit other users to view and fork public
+repositories through GitHub. No additional license is granted for use of
+original materials outside those platform rights. See `LICENSE` and
+`THIRD_PARTY_NOTICES.md`.
 
-### License File
-
-See the [`LICENSE`](./LICENSE) file for the complete MIT License.
-
-### Assets & Third-Party Content
-
-The MIT License applies to the original source code and project files created for NOIRÉ.
-
-Third-party assets such as photographs, fonts, icons, videos, music, libraries, and other externally sourced content may be subject to their own licenses or usage restrictions. You are responsible for checking and complying with the applicable license or terms for those assets before redistributing them.
 
