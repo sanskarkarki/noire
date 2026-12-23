@@ -1,21 +1,50 @@
-MIT License
+PROPRIETARY SOFTWARE AND CREATIVE WORKS NOTICE
 
-Copyright (c) 2026 Sanskar Karki
+Copyright © 2026 Sanskar Karki. All rights reserved in the original materials
+identified below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. SCOPE
+This notice applies only to original source code, original visual designs,
+original artwork, original written content, and other original materials in
+this repository that are owned by Sanskar Karki ("Owner Materials").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. NO ADDITIONAL PUBLIC LICENSE
+Except for rights expressly required by GitHub's then-current Terms of Service
+and functionality, no license or permission is granted to use the Owner
+Materials. In particular, no permission is granted to reproduce, modify,
+adapt, redistribute, sublicense, sell, or commercially exploit the Owner
+Materials outside the rights expressly provided by GitHub's platform terms.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. GITHUB PUBLIC-REPOSITORY RIGHTS
+This repository is public. By keeping it public, the repository owner is
+subject to GitHub's Terms of Service, including the rights those terms grant
+other GitHub users to view and fork public repository content through GitHub.
+This notice does not purport to remove, narrow, or override those platform
+rights. A fork or copy made through GitHub may remain available under the
+platform terms even if this repository is later made private or deleted.
+
+4. THIRD-PARTY MATERIALS
+This notice does not claim ownership of third-party software, open-source
+dependencies, fonts, photographs, icons, illustrations, audio, video, datasets,
+models, trademarks, or other materials owned by others. Those remain subject
+to their own licenses, permissions, and terms. Required notices and conditions
+must be preserved. Rights already granted under third-party licenses remain
+in force.
+
+5. OWNERSHIP
+The copyright holder retains all rights in the Owner Materials. This notice
+does not establish ownership of material created by another person or used
+under a third-party license. Contributions by other authors remain subject
+to their rights unless separately assigned in writing.
+
+6. NO WARRANTY
+The Owner Materials are provided "AS IS", without warranties or conditions
+of any kind, to the maximum extent permitted by applicable law.
+
+7. PERMISSIONS
+For written permission or licensing enquiries:
+https://github.com/sanskarkarki
+
+This notice does not retroactively revoke permissions already granted under
+a prior license or affect rights that applicable law does not permit the
+copyright holder to restrict.
